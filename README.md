@@ -16,4 +16,4 @@ This extension shows files in true creation order instead of alphabetical order.
 
 ---
 
-Built with ❤️ using VS Code Extension API.
+Built with Shreyansh Verma 🚀 using VS Code Extension API.

@@ -2,13 +2,10 @@
   "name": "creation-order-explorer",
   "displayName": "Creation Order Explorer",
   "description": "Shows files in creation order",
-  "version": "0.0.1",
-  "publisher": "yourname",
+  "version": "0.0.3",
+  "publisher": "Shreyanshdev",
   "icon": "icon.png",
-  "repository": {
-  "type": "git",
-  "url": "https://github.com/WhyShreyansh/creation-order-explorer"
-},
+  
 "engines": {
   "vscode": "^1.109.0"
 },
