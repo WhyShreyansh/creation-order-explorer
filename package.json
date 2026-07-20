@@ -1,14 +1,13 @@
 {
   "name": "creation-order-explorer",
   "displayName": "Creation Order Explorer",
-  "description": "Shows files in creation order",
-  "version": "0.0.3",
+  "description": "Shows files and folders in true creation order instead of alphabetical order.",
+  "version": "0.0.5",
   "publisher": "Shreyanshdev",
   "icon": "icon.png",
-  
-"engines": {
-  "vscode": "^1.109.0"
-},
+  "engines": {
+    "vscode": "^1.109.0"
+  },
   "categories": [
     "Other"
   ],
@@ -16,15 +15,7 @@
     "onView:creationOrderView"
   ],
   "main": "./out/extension.js",
-
   "contributes": {
-    "commands": [
-      {
-        "command": "creation-order-explorer.helloWorld",
-        "title": "Hello World"
-      }
-    ],
-
     "views": {
       "explorer": [
         {
@@ -34,7 +25,6 @@
       ]
     }
   },
-
   "scripts": {
     "vscode:prepublish": "npm run compile",
     "compile": "tsc -p ./",
@@ -43,7 +33,6 @@
     "lint": "eslint src",
     "test": "vscode-test"
   },
-
   "devDependencies": {
     "@types/vscode": "^1.109.0",
     "@types/mocha": "^10.0.10",

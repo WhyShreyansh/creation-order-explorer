@@ -4,11 +4,11 @@ import { FileSystem } from "../utils/FileSystem";
 
 export class CreationOrderProvider implements vscode.TreeDataProvider<FileItem> {
 
-    private _onDidChangeTreeData: vscode.EventEmitter<
-        FileItem | undefined | null | void
-    > = new vscode.EventEmitter();
+    private readonly _onDidChangeTreeData =
+        new vscode.EventEmitter<FileItem | undefined | void>();
 
-    readonly onDidChangeTreeData = this._onDidChangeTreeData.event;
+    readonly onDidChangeTreeData =
+        this._onDidChangeTreeData.event;
 
     refresh(): void {
         this._onDidChangeTreeData.fire();
@@ -20,31 +20,24 @@ export class CreationOrderProvider implements vscode.TreeDataProvider<FileItem> 
 
     getChildren(element?: FileItem): Thenable<FileItem[]> {
 
-        if (!vscode.workspace.workspaceFolders) {
+        const folders = vscode.workspace.workspaceFolders;
+
+        if (!folders) {
             return Promise.resolve([]);
         }
 
-        // Root folder
         if (!element) {
-
-            const root =
-                vscode.workspace.workspaceFolders[0].uri.fsPath;
-
             return Promise.resolve(
-                FileSystem.readDirectory(root)
+                FileSystem.readDirectory(folders[0].uri.fsPath)
             );
-
         }
 
-        // If this is a file, it has no children
         if (!element.isDirectory) {
             return Promise.resolve([]);
         }
 
-        // Read only this folder
         return Promise.resolve(
             FileSystem.readDirectory(element.fullPath)
         );
     }
-
 }

@@ -26,11 +26,8 @@ export class FileSystem {
             );
         }
 
-        items.sort((a, b) => {
-            return a.creationTime - b.creationTime;
-        });
+        items.sort((a, b) => a.creationTime - b.creationTime);
 
         return items;
     }
-
 }
