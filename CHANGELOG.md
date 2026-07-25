@@ -4,6 +4,13 @@ All notable changes to **Creation Order Explorer** are documented in this file.
 
 ---
 
+## [0.0.6]
+
+### 🎨 Changed
+
+- Updated the extension icon with a new modern design.
+- Refreshed branding for a cleaner and more recognizable Marketplace presence.
+
 ## [0.0.5]
 
 ### 🚀 Added

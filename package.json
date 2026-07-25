@@ -2,7 +2,7 @@
   "name": "creation-order-explorer",
   "displayName": "Creation Order Explorer",
   "description": "Shows files and folders in true creation order instead of alphabetical order.",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "publisher": "Shreyanshdev",
   "icon": "icon.png",
   "engines": {
